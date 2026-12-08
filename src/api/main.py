@@ -197,7 +197,7 @@ async def lifespan(app: FastAPI):
     # Team leaderboard is derived: mean of the current roster's player ratings,
     # so a roster change moves the ranking immediately.
     app.state.team_ratings = elo_model.team_ratings(
-        _team_rating_rosters(id_rosters, lineups, known_teams)
+        _team_rating_rosters(id_rosters, lineups, known_teams | set(id_rosters))
     )
     app.state.team_info = load_team_info(_DATA / "team_status.json")
 
