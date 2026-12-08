@@ -6,15 +6,18 @@
 
 [![Live demo](https://img.shields.io/badge/live%20demo-rlcs--roster--optimizer-2ea44f?style=for-the-badge)](https://rlcs-roster-optimizer.alexandergarcia.xyz/)
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/asg5704/rocket-league-predictor/actions/workflows/ci.yml/badge.svg)](https://github.com/asg5704/rocket-league-predictor/actions/workflows/ci.yml)
 [![pip-audit](https://github.com/asg5704/rocket-league-predictor/actions/workflows/pip-audit.yml/badge.svg)](https://github.com/asg5704/rocket-league-predictor/actions/workflows/pip-audit.yml)
-![Python](https://img.shields.io/badge/python-3.14-3776AB?logo=python&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-303-brightgreen)
+
+![Python](https://img.shields.io/badge/Python-3.15-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-283-brightgreen)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+
 
 [Live demo](https://rlcs-roster-optimizer.alexandergarcia.xyz/) ·
 [How it works](#how-it-works) ·
@@ -86,8 +89,8 @@ Pro matches are close by nature, and the dataset is small. The model carries a r
 
 ### Prerequisites
 
-- Python 3.14
-- Node.js 22 and [pnpm](https://pnpm.io)
+- Python 3.15
+- Node.js 26 and [pnpm](https://pnpm.io)
 - A [Ballchasing API key](https://ballchasing.com/upload) (only needed to collect new data; the trained models and processed data are included)
 
 ### Run locally
