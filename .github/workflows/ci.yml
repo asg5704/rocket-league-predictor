@@ -50,3 +50,31 @@ jobs:
         run: pnpm run lint
       - name: Typecheck and build
         run: pnpm run build
+
+  docker:
+    name: Docker (build and smoke test)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      # The image installs with `pip install --no-deps`, so a missing
+      # transitive dependency only shows up when the app is imported.
+      # Building is not enough; start the container and hit it.
+      - name: Build image
+        run: docker build -t rl-smoke .
+      - name: Start container
+        run: docker run -d --name rl-smoke -p 8000:8000 rl-smoke
+      - name: Wait for the app to answer
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:8000/docs >/dev/null; then
+              echo "App is up"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "App did not become healthy in 60s"
+          exit 1
+      - name: Container logs
+        if: failure()
+        run: docker logs rl-smoke
