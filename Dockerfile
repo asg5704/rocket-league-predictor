@@ -1,7 +1,7 @@
 # --- Stage 1: build the React frontend ---------------------------------
 FROM node:26-alpine AS frontend
 WORKDIR /app
-RUN npm install -g pnpm@11.5.2
+RUN npm install -g pnpm@12.26.0
 COPY frontend/package.json frontend/pnpm-lock.yaml ./
 RUN pnpm install --frozen-lockfile
 COPY frontend/ ./
@@ -22,7 +22,7 @@ RUN pip install --no-cache-dir --no-compile --no-deps -r requirements-prod.txt
 # xgboost/pyarrow/scipy/pandas/sklearn/numpy ship compiled extensions with
 # debug symbols, plus their own bundled test suites — none of it is needed
 # at runtime. Stripping + pruning cuts several hundred MB off the image.
-RUN SITE_PACKAGES=/usr/local/lib/python3.14/site-packages && \
+RUN SITE_PACKAGES=/usr/local/lib/python3.15/site-packages && \
     find "$SITE_PACKAGES" -name '*.so' -exec strip --strip-unneeded {} + && \
     find "$SITE_PACKAGES" -regextype posix-extended -regex '.*/tests?$' -type d -exec rm -rf {} + && \
     find "$SITE_PACKAGES" -name '__pycache__' -exec rm -rf {} +
@@ -31,7 +31,7 @@ RUN SITE_PACKAGES=/usr/local/lib/python3.14/site-packages && \
 FROM python:3.15-slim AS backend
 WORKDIR /app
 
-COPY --from=py-builder /usr/local/lib/python3.14/site-packages /usr/local/lib/python3.14/site-packages
+COPY --from=py-builder /usr/local/lib/python3.15/site-packages /usr/local/lib/python3.15/site-packages
 COPY src/ src/
 COPY data/processed/ data/processed/
 COPY data/models/ data/models/
