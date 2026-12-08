@@ -109,6 +109,16 @@ def merge_rosters(
         out.setdefault(team, [])
         if name not in out[team]:
             out[team].append(name)
+    # A team's lineup comes from its own latest match, so a player who has
+    # since played for another team (or been released) would still be listed
+    # on the old one. Keep a player only on their current team.
+    current = {
+        player_names[pid]: (None if pd.isna(team) else team)
+        for pid, team in new.items()
+        if pid in player_names
+    }
+    for team, names in out.items():
+        out[team] = [n for n in names if current.get(n, team) == team]
     return {t: sorted(n, key=str.lower) for t, n in out.items() if n}
 
 

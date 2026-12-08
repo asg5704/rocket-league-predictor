@@ -7,6 +7,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from src.api.main import app
+from src.api.roster_overrides import load_overrides, resolve_team
 from src.api.team_status import TeamInfo, load_team_info, validate_team_info
 import pandas as pd
 
@@ -45,6 +46,12 @@ def test_real_team_status_file_is_valid():
     raw = json.loads((ROOT / "data" / "processed" / "team_status.json").read_text())
     m = pd.read_parquet(ROOT / "data" / "processed" / "matches.parquet")
     known = set(m["blue_team_name"]) | set(m["orange_team_name"])
+    # Teams that exist only in roster overrides (no replays yet) are valid too.
+    known |= {
+        resolve_team(o["team"], known)
+        for o in load_overrides(ROOT / "data" / "players" / "roster_overrides.json")
+        if o.get("team")
+    }
     assert validate_team_info(raw, known) == []
 
 
