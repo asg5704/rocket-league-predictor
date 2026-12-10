@@ -134,12 +134,14 @@ class BallchasingAPI:
         name: Optional[str] = None,
         creator: Optional[str] = None,
         count: int = 200,
+        parent: Optional[str] = None,
     ) -> List[Dict]:
         """
         Search for replay groups by name or uploader.
 
         :param name: Partial name match, e.g. "RLCS" or "World Championship".
         :param creator: Filter by uploader's Steam/Epic ID or display name.
+        :param parent: Only return direct children of this group ID.
         :param count: Max results to return (API cap is 200).
         :return: List of group metadata dicts.
         """
@@ -148,9 +150,24 @@ class BallchasingAPI:
             params["name"] = name
         if creator:
             params["creator"] = creator
+        if parent:
+            params["group"] = parent
 
         response = self._get(f"{self.BASE_URL}/groups", params=params)
         return response.json().get("list", [])
+
+    def iter_group_tree(self, group_id: str, delay: float = 1.2) -> Generator[str, None, None]:
+        """
+        Yield ``group_id`` and every descendant group ID (depth-first).
+
+        Ballchasing's ``/replays?group=`` filter is NOT recursive: replays only
+        match the exact group that holds them (for RLCS that is the per-series
+        leaf group, e.g. ``twis-vs-m80-...``), so parents must be expanded.
+        """
+        yield group_id
+        for child in self.list_groups(parent=group_id):
+            time.sleep(delay)
+            yield from self.iter_group_tree(child["id"], delay=delay)
 
     # -------------------------------------------------------------------------
     # Download helpers
@@ -177,7 +194,18 @@ class BallchasingAPI:
         output_dir.mkdir(parents=True, exist_ok=True)
 
         downloaded = 0
-        for meta in self.iter_replays(group=group_id, max_replays=max_replays, delay=delay):
+        seen = 0
+
+        def _replays():
+            nonlocal seen
+            for gid in self.iter_group_tree(group_id, delay=delay):
+                for meta in self.iter_replays(group=gid, max_replays=max_replays, delay=delay):
+                    if seen >= max_replays:
+                        return
+                    seen += 1
+                    yield meta
+
+        for meta in _replays():
             replay_id = meta["id"]
             filepath = output_dir / f"{replay_id}.json"
 

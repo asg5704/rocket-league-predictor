@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "RLCS Club 2027",
+    "matches": 380,
+    "players": 135,
+    "teams": 41,
+    "silhouette": 0.0925,
+    "xgboostAccuracy": 0.575,
+    "xgboostRocAuc": 0.588,
+    "top3": [
+      "Team Falcons",
+      "Team Vitality",
+      "Gentle Mates"
+    ]
+  },
+  {
     "date": "2026-11-18",
     "title": "Per-player Elo (K=16)",
     "matches": 328,
