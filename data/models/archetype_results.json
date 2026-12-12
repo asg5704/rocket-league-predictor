@@ -1,20 +1,20 @@
 {
   "kmeans": {
-    "silhouette": 0.09437807223109544,
+    "silhouette": 0.1135561802662753,
     "distribution": {
-      "anchor": 49,
-      "flex": 33,
-      "striker": 33,
-      "unknown": 20
+      "striker": 51,
+      "anchor": 46,
+      "unknown": 20,
+      "flex": 18
     }
   },
   "gmm": {
-    "silhouette": 0.09588254552212398,
+    "silhouette": 0.10404189180601972,
     "distribution": {
-      "striker": 55,
-      "anchor": 47,
+      "flex": 54,
+      "anchor": 50,
       "unknown": 20,
-      "flex": 13
+      "striker": 11
     }
   }
 }
