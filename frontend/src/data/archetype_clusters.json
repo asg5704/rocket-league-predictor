@@ -3,1087 +3,1087 @@
     {
       "id": "296fb9be36c945aa87e8421c5e937cd1",
       "name": "kv1.exe",
-      "archetype": "flex",
-      "x": -3.646,
-      "y": -5.149,
+      "archetype": "anchor",
+      "x": -3.852,
+      "y": -4.915,
       "n_games": 5
     },
     {
       "id": "5289682c045e48b8a7173c8d4e34a4d9",
-      "name": "5289682c",
-      "archetype": "anchor",
-      "x": -0.271,
-      "y": 1.283,
+      "name": "mtzr",
+      "archetype": "striker",
+      "x": -0.207,
+      "y": 1.433,
       "n_games": 11
     },
     {
       "id": "76561198050138810",
       "name": "Wee_Casper",
       "archetype": "flex",
-      "x": -1.23,
-      "y": -3.363,
+      "x": -1.355,
+      "y": -3.26,
       "n_games": 5
     },
     {
       "id": "76561198052159821",
       "name": "Torsos",
-      "archetype": "striker",
-      "x": 3.455,
-      "y": -1.891,
+      "archetype": "flex",
+      "x": 3.394,
+      "y": -2.153,
       "n_games": 9
     },
     {
       "id": "76561198053744609",
       "name": "BananaCat",
       "archetype": "flex",
-      "x": -0.364,
-      "y": -1.907,
+      "x": -0.423,
+      "y": -2.051,
       "n_games": 5
     },
     {
       "id": "76561198126096484",
       "name": "suco",
       "archetype": "anchor",
-      "x": -1.403,
-      "y": 0.783,
+      "x": -1.37,
+      "y": 0.796,
       "n_games": 19
     },
     {
       "id": "76561198129528178",
       "name": "ops",
       "archetype": "anchor",
-      "x": -1.767,
-      "y": 1.261,
+      "x": -1.746,
+      "y": 1.355,
       "n_games": 31
     },
     {
       "id": "76561198130156848",
       "name": "Cata",
-      "archetype": "striker",
-      "x": 0.392,
-      "y": -0.602,
+      "archetype": "flex",
+      "x": 0.374,
+      "y": -0.584,
       "n_games": 22
     },
     {
       "id": "76561198136195715",
       "name": "ballerrees",
       "archetype": "anchor",
-      "x": -0.568,
-      "y": 0.939,
+      "x": -0.477,
+      "y": 0.897,
       "n_games": 8
     },
     {
       "id": "76561198140346624",
       "name": "reyyn",
-      "archetype": "flex",
-      "x": -2.744,
-      "y": -1.667,
+      "archetype": "anchor",
+      "x": -2.81,
+      "y": -1.629,
       "n_games": 11
     },
     {
       "id": "76561198143210154",
       "name": "LCT",
       "archetype": "anchor",
-      "x": -1.742,
-      "y": 0.658,
+      "x": -1.72,
+      "y": 0.859,
       "n_games": 8
     },
     {
       "id": "76561198144145654",
       "name": "zen",
       "archetype": "striker",
-      "x": 1.098,
-      "y": 2.532,
-      "n_games": 62
+      "x": 1.582,
+      "y": 2.835,
+      "n_games": 70
     },
     {
       "id": "76561198153434719",
       "name": "Aztr",
       "archetype": "anchor",
-      "x": -1.307,
-      "y": 2.274,
+      "x": -1.218,
+      "y": 2.33,
       "n_games": 19
     },
     {
       "id": "76561198161695114",
       "name": "KnS",
       "archetype": "anchor",
-      "x": -2.98,
-      "y": 1.669,
+      "x": -2.926,
+      "y": 1.786,
       "n_games": 7
     },
     {
       "id": "76561198171057149",
       "name": "Scorch",
       "archetype": "anchor",
-      "x": -5.014,
-      "y": 0.767,
+      "x": -4.981,
+      "y": 0.877,
       "n_games": 5
     },
     {
       "id": "76561198179762957",
       "name": "sek",
-      "archetype": "striker",
-      "x": 2.667,
-      "y": -2.893,
+      "archetype": "flex",
+      "x": 2.537,
+      "y": -2.89,
       "n_games": 5
     },
     {
       "id": "76561198193599677",
       "name": "Folly",
-      "archetype": "flex",
-      "x": -2.318,
-      "y": -1.31,
+      "archetype": "anchor",
+      "x": -2.387,
+      "y": -1.075,
       "n_games": 5
     },
     {
       "id": "76561198224723032",
       "name": "kofyr",
-      "archetype": "striker",
-      "x": 0.495,
-      "y": -1.024,
+      "archetype": "flex",
+      "x": 0.433,
+      "y": -0.963,
       "n_games": 29
     },
     {
       "id": "76561198242455752",
       "name": "Stake",
       "archetype": "anchor",
-      "x": -3.463,
-      "y": 1.545,
+      "x": -3.407,
+      "y": 1.628,
       "n_games": 5
     },
     {
       "id": "76561198251294600",
       "name": "Suspect",
       "archetype": "striker",
-      "x": 0.727,
-      "y": 0.766,
+      "x": 0.748,
+      "y": 0.764,
       "n_games": 10
     },
     {
       "id": "76561198256947172",
       "name": "2Die4",
       "archetype": "striker",
-      "x": 3.228,
-      "y": 3.003,
+      "x": 3.348,
+      "y": 2.831,
       "n_games": 5
     },
     {
       "id": "76561198258466111",
       "name": "ExoTiiK",
-      "archetype": "striker",
-      "x": -0.044,
-      "y": -1.029,
+      "archetype": "flex",
+      "x": -0.095,
+      "y": -1.041,
       "n_games": 54
     },
     {
       "id": "76561198276553458",
       "name": "DRUFINHO",
-      "archetype": "striker",
-      "x": 0.312,
-      "y": -1.582,
+      "archetype": "flex",
+      "x": 0.238,
+      "y": -1.658,
       "n_games": 36
     },
     {
       "id": "76561198283318718",
       "name": "DrKnown",
-      "archetype": "striker",
-      "x": 1.978,
-      "y": -0.186,
+      "archetype": "flex",
+      "x": 1.976,
+      "y": -0.331,
       "n_games": 10
     },
     {
       "id": "76561198284393407",
       "name": "BeastMode",
       "archetype": "striker",
-      "x": 3.112,
-      "y": 0.085,
-      "n_games": 67
+      "x": 2.913,
+      "y": 0.163,
+      "n_games": 76
     },
     {
       "id": "76561198289610054",
       "name": "Atow",
       "archetype": "striker",
-      "x": 3.899,
-      "y": 0.115,
-      "n_games": 61
+      "x": 3.945,
+      "y": 0.182,
+      "n_games": 69
     },
     {
       "id": "76561198291064036",
       "name": "nerve",
       "archetype": "anchor",
-      "x": -4.102,
-      "y": 1.788,
+      "x": -4.029,
+      "y": 1.831,
       "n_games": 5
     },
     {
       "id": "76561198296806355",
       "name": "Zombie",
       "archetype": "flex",
-      "x": -1.031,
-      "y": -3.141,
+      "x": -1.142,
+      "y": -3.119,
       "n_games": 5
     },
     {
       "id": "76561198299709908",
       "name": "jstn.",
       "archetype": "striker",
-      "x": 2.072,
-      "y": 0.5,
+      "x": 2.093,
+      "y": 0.499,
       "n_games": 19
     },
     {
       "id": "76561198300085588",
       "name": "Ghaazi",
       "archetype": "striker",
-      "x": 2.23,
-      "y": 0.512,
-      "n_games": 17
+      "x": 3.039,
+      "y": 1.335,
+      "n_games": 21
     },
     {
       "id": "76561198300536450",
       "name": "ejby",
-      "archetype": "flex",
-      "x": -6.291,
-      "y": -1.682,
+      "archetype": "anchor",
+      "x": -6.326,
+      "y": -1.334,
       "n_games": 13
     },
     {
       "id": "76561198301234310",
       "name": "sad",
       "archetype": "anchor",
-      "x": -1.669,
-      "y": -0.166,
+      "x": -1.683,
+      "y": -0.025,
       "n_games": 19
     },
     {
       "id": "76561198310026159",
       "name": "Kevin",
       "archetype": "flex",
-      "x": 1.34,
-      "y": -4.983,
+      "x": 1.141,
+      "y": -5.045,
       "n_games": 22
     },
     {
       "id": "76561198323209973",
       "name": "lagly.",
-      "archetype": "striker",
-      "x": 1.245,
-      "y": -0.825,
+      "archetype": "flex",
+      "x": 1.199,
+      "y": -0.866,
       "n_games": 5
     },
     {
       "id": "76561198324387859",
       "name": "Tox",
-      "archetype": "striker",
-      "x": 0.094,
-      "y": -1.376,
+      "archetype": "flex",
+      "x": 0.016,
+      "y": -1.529,
       "n_games": 7
     },
     {
       "id": "76561198327846028",
       "name": "Firstkiller",
       "archetype": "striker",
-      "x": 1.891,
-      "y": 1.572,
+      "x": 1.935,
+      "y": 1.511,
       "n_games": 61
     },
     {
       "id": "76561198329958930",
       "name": "Caleb",
       "archetype": "striker",
-      "x": 3.399,
-      "y": 0.637,
+      "x": 3.403,
+      "y": 0.568,
       "n_games": 20
     },
     {
       "id": "76561198344082226",
       "name": "misery",
       "archetype": "anchor",
-      "x": -1.65,
-      "y": 2.46,
+      "x": -1.555,
+      "y": 2.366,
       "n_games": 7
     },
     {
       "id": "76561198351218981",
       "name": "frosty",
       "archetype": "anchor",
-      "x": -0.868,
-      "y": 0.945,
+      "x": -0.821,
+      "y": 1.178,
       "n_games": 16
     },
     {
       "id": "76561198354196137",
       "name": "Bemmz",
       "archetype": "anchor",
-      "x": -2.23,
-      "y": 0.239,
+      "x": -2.22,
+      "y": 0.251,
       "n_games": 15
     },
     {
       "id": "76561198354634618",
       "name": "hntr",
       "archetype": "anchor",
-      "x": -1.055,
-      "y": 0.763,
+      "x": -1.024,
+      "y": 0.851,
       "n_games": 20
     },
     {
       "id": "76561198379632184",
       "name": "Jeff",
-      "archetype": "flex",
-      "x": -5.481,
-      "y": -1.118,
+      "archetype": "anchor",
+      "x": -5.528,
+      "y": -0.955,
       "n_games": 5
     },
     {
       "id": "76561198381037239",
       "name": "Oski",
-      "archetype": "striker",
-      "x": 1.583,
-      "y": -0.046,
-      "n_games": 54
+      "archetype": "flex",
+      "x": 1.714,
+      "y": 0.095,
+      "n_games": 58
     },
     {
       "id": "76561198381787004",
       "name": "tawk",
-      "archetype": "striker",
-      "x": 1.903,
-      "y": -2.448,
-      "n_games": 25
+      "archetype": "flex",
+      "x": 1.456,
+      "y": -2.056,
+      "n_games": 34
     },
     {
       "id": "76561198393153848",
       "name": "flare",
-      "archetype": "striker",
-      "x": 2.362,
-      "y": -0.543,
+      "archetype": "flex",
+      "x": 2.346,
+      "y": -0.701,
       "n_games": 7
     },
     {
       "id": "76561198397306747",
       "name": "oaly",
-      "archetype": "striker",
-      "x": 1.77,
-      "y": -1.013,
+      "archetype": "flex",
+      "x": 1.728,
+      "y": -1.126,
       "n_games": 33
     },
     {
       "id": "76561198398125000",
       "name": "Lj",
-      "archetype": "anchor",
-      "x": -0.068,
-      "y": -0.165,
+      "archetype": "striker",
+      "x": -0.075,
+      "y": -0.114,
       "n_games": 65
     },
     {
       "id": "76561198409065326",
       "name": "Snowyy",
       "archetype": "flex",
-      "x": -0.626,
-      "y": -1.752,
+      "x": -0.686,
+      "y": -1.887,
       "n_games": 14
     },
     {
       "id": "76561198410931886",
       "name": "Fever",
       "archetype": "anchor",
-      "x": -1.703,
-      "y": -0.176,
+      "x": -1.694,
+      "y": -0.04,
       "n_games": 20
     },
     {
       "id": "76561198424940809",
       "name": "crN .",
-      "archetype": "flex",
-      "x": -1.695,
-      "y": -1.96,
+      "archetype": "anchor",
+      "x": -1.784,
+      "y": -1.78,
       "n_games": 15
     },
     {
       "id": "76561198437927303",
       "name": "LuiisP",
       "archetype": "striker",
-      "x": 5.534,
-      "y": 2.224,
+      "x": 5.641,
+      "y": 1.947,
       "n_games": 5
     },
     {
       "id": "76561198440678470",
       "name": "brAd",
-      "archetype": "striker",
-      "x": 1.972,
-      "y": -2.71,
+      "archetype": "flex",
+      "x": 1.866,
+      "y": -2.765,
       "n_games": 5
     },
     {
       "id": "76561198448833513",
       "name": "Davitrox",
       "archetype": "striker",
-      "x": 2.093,
-      "y": 1.353,
+      "x": 2.138,
+      "y": 1.354,
       "n_games": 7
     },
     {
       "id": "76561198449710328",
       "name": "droppz",
       "archetype": "striker",
-      "x": 0.729,
-      "y": 1.757,
+      "x": 0.803,
+      "y": 1.739,
       "n_games": 17
     },
     {
       "id": "76561198799189161",
       "name": "Daniel",
       "archetype": "striker",
-      "x": 2.109,
-      "y": -0.139,
+      "x": 2.108,
+      "y": -0.174,
       "n_games": 74
     },
     {
       "id": "76561198799226283",
       "name": "Chronic",
       "archetype": "anchor",
-      "x": -2.647,
-      "y": 0.525,
-      "n_games": 37
+      "x": -2.358,
+      "y": 0.5,
+      "n_games": 46
     },
     {
       "id": "76561198802792967",
       "name": "2Piece",
       "archetype": "flex",
-      "x": -0.159,
-      "y": -1.592,
+      "x": -0.223,
+      "y": -1.622,
       "n_games": 33
     },
     {
       "id": "76561198803799478",
       "name": "Lostt.",
       "archetype": "anchor",
-      "x": -0.514,
-      "y": 0.402,
+      "x": -0.497,
+      "y": 0.398,
       "n_games": 45
     },
     {
       "id": "76561198804681575",
       "name": "kv1.exe",
       "archetype": "anchor",
-      "x": -1.923,
-      "y": 2.131,
-      "n_games": 11
+      "x": -2.094,
+      "y": 0.975,
+      "n_games": 15
     },
     {
       "id": "76561198807532049",
       "name": "Joyo",
-      "archetype": "flex",
-      "x": -2.749,
-      "y": -1.126,
+      "archetype": "anchor",
+      "x": -2.801,
+      "y": -1.021,
       "n_games": 42
     },
     {
       "id": "76561198823985212",
       "name": "M0nkey M00n",
       "archetype": "striker",
-      "x": 0.82,
-      "y": 0.007,
+      "x": 0.816,
+      "y": 0.001,
       "n_games": 37
     },
     {
       "id": "76561198826433632",
       "name": "tehqoz",
       "archetype": "striker",
-      "x": 1.383,
-      "y": 1.229,
+      "x": 1.424,
+      "y": 1.203,
       "n_games": 26
     },
     {
       "id": "76561198836875091",
       "name": "evohpaniniwine",
       "archetype": "anchor",
-      "x": -2.632,
-      "y": -0.105,
+      "x": -2.605,
+      "y": -0.044,
       "n_games": 8
     },
     {
       "id": "76561198838703744",
       "name": "nass",
-      "archetype": "anchor",
-      "x": 0.227,
-      "y": 2.294,
-      "n_games": 54
+      "archetype": "striker",
+      "x": 0.382,
+      "y": 2.164,
+      "n_games": 58
     },
     {
       "id": "76561198843262824",
       "name": "Archie",
       "archetype": "anchor",
-      "x": -0.499,
-      "y": -0.145,
+      "x": -0.501,
+      "y": -0.038,
       "n_games": 55
     },
     {
       "id": "76561198845948731",
       "name": "cRR",
-      "archetype": "striker",
-      "x": 2.304,
-      "y": -1.355,
-      "n_games": 31
+      "archetype": "flex",
+      "x": 1.715,
+      "y": -1.936,
+      "n_games": 35
     },
     {
       "id": "76561198856200686",
       "name": "yANXNZ^^",
-      "archetype": "striker",
-      "x": 0.845,
-      "y": 0.402,
-      "n_games": 48
+      "archetype": "flex",
+      "x": 0.623,
+      "y": 0.344,
+      "n_games": 52
     },
     {
       "id": "76561198872980900",
       "name": "Rmn9",
       "archetype": "striker",
-      "x": 1.909,
-      "y": 1.158,
+      "x": 1.97,
+      "y": 1.172,
       "n_games": 7
     },
     {
       "id": "76561198873085926",
       "name": "Reysbull",
       "archetype": "anchor",
-      "x": -1.847,
-      "y": 0.811,
+      "x": -1.806,
+      "y": 0.98,
       "n_games": 19
     },
     {
       "id": "76561198873686308",
       "name": "rise.",
-      "archetype": "striker",
-      "x": 0.129,
-      "y": -1.211,
+      "archetype": "flex",
+      "x": 0.094,
+      "y": -1.114,
       "n_games": 14
     },
     {
       "id": "76561198879295437",
       "name": "AtomiK",
-      "archetype": "anchor",
-      "x": -0.072,
-      "y": 2.796,
-      "n_games": 28
+      "archetype": "striker",
+      "x": 0.27,
+      "y": 2.854,
+      "n_games": 32
     },
     {
       "id": "76561198880724484",
       "name": "diaz",
       "archetype": "striker",
-      "x": 0.53,
-      "y": 0.699,
-      "n_games": 30
+      "x": 0.763,
+      "y": 0.866,
+      "n_games": 34
     },
     {
       "id": "76561198882536888",
       "name": "Lunar",
-      "archetype": "striker",
-      "x": 0.78,
-      "y": 0.257,
+      "archetype": "flex",
+      "x": 0.819,
+      "y": 0.153,
       "n_games": 8
     },
     {
       "id": "76561198937066432",
       "name": "wisty",
-      "archetype": "striker",
-      "x": 0.317,
-      "y": -1.877,
+      "archetype": "flex",
+      "x": 0.202,
+      "y": -2.004,
       "n_games": 19
     },
     {
       "id": "76561198953926134",
       "name": "Sphinx",
-      "archetype": "striker",
-      "x": 3.033,
-      "y": -1.629,
+      "archetype": "flex",
+      "x": 2.956,
+      "y": -1.765,
       "n_games": 22
     },
     {
       "id": "76561198956605973",
       "name": "TempoH",
       "archetype": "anchor",
-      "x": -3.261,
-      "y": 2.803,
+      "x": -3.156,
+      "y": 2.967,
       "n_games": 16
     },
     {
       "id": "76561198959074903",
       "name": "Fiberr",
       "archetype": "anchor",
-      "x": -0.753,
-      "y": 0.527,
+      "x": -0.742,
+      "y": 0.563,
       "n_games": 34
     },
     {
       "id": "76561198960239428",
       "name": "vatira",
       "archetype": "striker",
-      "x": 2.21,
-      "y": 0.764,
-      "n_games": 61
+      "x": 2.19,
+      "y": 0.867,
+      "n_games": 69
     },
     {
       "id": "76561198963825117",
       "name": "prozy",
-      "archetype": "anchor",
-      "x": 0.208,
-      "y": 1.05,
-      "n_games": 13
+      "archetype": "flex",
+      "x": -0.243,
+      "y": -0.631,
+      "n_games": 17
     },
     {
       "id": "76561198965054402",
       "name": "Sweaty",
       "archetype": "flex",
-      "x": -0.686,
-      "y": -1.133,
+      "x": -0.734,
+      "y": -1.068,
       "n_games": 17
     },
     {
       "id": "76561198969736671",
       "name": "bananahead",
       "archetype": "striker",
-      "x": 2.826,
-      "y": 1.509,
+      "x": 2.871,
+      "y": 1.447,
       "n_games": 18
     },
     {
       "id": "76561198974429177",
       "name": "Joreuz",
       "archetype": "anchor",
-      "x": -1.618,
-      "y": 1.688,
+      "x": -1.54,
+      "y": 1.818,
       "n_games": 31
     },
     {
       "id": "76561198980777579",
       "name": "Kiileerrz",
       "archetype": "anchor",
-      "x": -1.176,
-      "y": 2.905,
-      "n_games": 64
+      "x": -1.245,
+      "y": 2.789,
+      "n_games": 69
     },
     {
       "id": "76561198984563626",
       "name": "swiftt./",
       "archetype": "anchor",
-      "x": -0.934,
-      "y": 0.845,
-      "n_games": 32
+      "x": -1.118,
+      "y": 0.364,
+      "n_games": 36
     },
     {
       "id": "76561198993489087",
       "name": "Trook",
       "archetype": "anchor",
-      "x": -0.942,
-      "y": 2.453,
+      "x": -0.86,
+      "y": 2.562,
       "n_games": 21
     },
     {
       "id": "76561198994386260",
       "name": "Atomic",
-      "archetype": "striker",
-      "x": 1.035,
-      "y": -0.563,
+      "archetype": "flex",
+      "x": 1.014,
+      "y": -0.598,
       "n_games": 74
     },
     {
       "id": "76561198994499073",
       "name": "Rezears",
       "archetype": "anchor",
-      "x": -1.632,
-      "y": -1.028,
+      "x": -1.699,
+      "y": -0.832,
       "n_games": 7
     },
     {
       "id": "76561198994793330",
       "name": "trk511",
-      "archetype": "striker",
-      "x": 2.98,
-      "y": -0.312,
-      "n_games": 41
+      "archetype": "flex",
+      "x": 3.214,
+      "y": -0.29,
+      "n_games": 45
     },
     {
       "id": "76561198996391380",
       "name": "Dorito",
       "archetype": "flex",
-      "x": -0.785,
-      "y": -2.605,
-      "n_games": 16
+      "x": -0.125,
+      "y": -2.338,
+      "n_games": 20
     },
     {
       "id": "76561198996913568",
       "name": "Superlachie",
       "archetype": "anchor",
-      "x": -1.877,
-      "y": -0.186,
+      "x": -1.868,
+      "y": -0.05,
       "n_games": 23
     },
     {
       "id": "76561199000177080",
       "name": "Kekkles",
       "archetype": "striker",
-      "x": 3.8,
-      "y": -0.243,
+      "x": 3.802,
+      "y": -0.308,
       "n_games": 8
     },
     {
       "id": "76561199003737995",
       "name": "Motta",
       "archetype": "anchor",
-      "x": -0.396,
-      "y": 0.331,
+      "x": -0.395,
+      "y": 0.348,
       "n_games": 18
     },
     {
       "id": "76561199008500031",
       "name": "kaka",
       "archetype": "striker",
-      "x": 3.235,
-      "y": 0.421,
+      "x": 3.256,
+      "y": 0.413,
       "n_games": 11
     },
     {
       "id": "76561199013030566",
       "name": "juicy",
       "archetype": "striker",
-      "x": 0.497,
-      "y": -0.055,
+      "x": 0.485,
+      "y": 0.017,
       "n_games": 50
     },
     {
       "id": "76561199013057612",
       "name": "Seikoo",
       "archetype": "anchor",
-      "x": -1.243,
-      "y": 2.619,
+      "x": -1.135,
+      "y": 2.719,
       "n_games": 44
     },
     {
       "id": "76561199014096651",
       "name": "gunz",
       "archetype": "anchor",
-      "x": -1.233,
-      "y": -0.172,
+      "x": -1.244,
+      "y": -0.121,
       "n_games": 26
     },
     {
       "id": "76561199017029799",
       "name": "Rw9",
-      "archetype": "anchor",
-      "x": 0.237,
-      "y": 0.515,
-      "n_games": 64
+      "archetype": "flex",
+      "x": 0.275,
+      "y": 0.604,
+      "n_games": 69
     },
     {
       "id": "76561199019121536",
       "name": "gus",
       "archetype": "anchor",
-      "x": -0.598,
-      "y": -0.196,
+      "x": -0.611,
+      "y": -0.096,
       "n_games": 34
     },
     {
       "id": "76561199019981824",
       "name": "Nwpo",
       "archetype": "striker",
-      "x": 5.447,
-      "y": 1.04,
-      "n_games": 35
+      "x": 5.589,
+      "y": 1.017,
+      "n_games": 39
     },
     {
       "id": "76561199022824414",
       "name": "ajg",
       "archetype": "anchor",
-      "x": -1.537,
-      "y": 0.917,
-      "n_games": 16
+      "x": -1.666,
+      "y": 0.832,
+      "n_games": 20
     },
     {
       "id": "76561199023677910",
       "name": "ApparentlyJack",
-      "archetype": "flex",
-      "x": -1.497,
-      "y": -1.591,
+      "archetype": "anchor",
+      "x": -1.553,
+      "y": -1.501,
       "n_games": 27
     },
     {
       "id": "76561199027001075",
       "name": "accro",
       "archetype": "anchor",
-      "x": -1.766,
-      "y": -0.26,
+      "x": -1.804,
+      "y": -0.208,
       "n_games": 22
     },
     {
       "id": "76561199031413358",
       "name": "dralii",
-      "archetype": "anchor",
-      "x": 0.529,
-      "y": 1.199,
-      "n_games": 67
+      "archetype": "striker",
+      "x": 0.328,
+      "y": 1.057,
+      "n_games": 72
     },
     {
       "id": "76561199040948526",
       "name": "solar",
       "archetype": "striker",
-      "x": 1.258,
-      "y": 0.55,
+      "x": 1.276,
+      "y": 0.421,
       "n_games": 10
     },
     {
       "id": "76561199045907333",
       "name": "reveal",
       "archetype": "striker",
-      "x": 1.348,
-      "y": -0.458,
+      "x": 1.318,
+      "y": -0.487,
       "n_games": 26
     },
     {
       "id": "76561199047701758",
       "name": "stizzy",
       "archetype": "anchor",
-      "x": -0.776,
-      "y": 1.344,
-      "n_games": 54
+      "x": -0.905,
+      "y": 1.423,
+      "n_games": 58
     },
     {
       "id": "76561199048494276",
       "name": "zach",
-      "archetype": "anchor",
-      "x": -0.385,
-      "y": 2.793,
+      "archetype": "striker",
+      "x": -0.295,
+      "y": 2.836,
       "n_games": 14
     },
     {
       "id": "76561199056379402",
       "name": "Wahvey",
       "archetype": "striker",
-      "x": 3.478,
-      "y": -1.34,
+      "x": 3.405,
+      "y": -1.491,
       "n_games": 33
     },
     {
       "id": "76561199073713301",
       "name": "laxin",
-      "archetype": "striker",
-      "x": 3.195,
-      "y": -2.228,
+      "archetype": "flex",
+      "x": 3.092,
+      "y": -2.209,
       "n_games": 8
     },
     {
       "id": "76561199076031564",
       "name": "CHEESE.",
       "archetype": "striker",
-      "x": 3.804,
-      "y": -1.044,
+      "x": 3.763,
+      "y": -1.214,
       "n_games": 19
     },
     {
       "id": "76561199170815325",
       "name": "Nush",
       "archetype": "anchor",
-      "x": -3.546,
-      "y": 4.383,
+      "x": -3.398,
+      "y": 4.647,
       "n_games": 21
     },
     {
       "id": "76561199576880536",
       "name": "kevinacho",
-      "archetype": "anchor",
-      "x": -0.16,
-      "y": -0.335,
+      "archetype": "flex",
+      "x": -0.147,
+      "y": -0.46,
       "n_games": 7
     },
     {
       "id": "7b0a8337c2c14d3fb124a0c701012bc9",
       "name": "Cyx511",
-      "archetype": "flex",
-      "x": -5.294,
-      "y": -4.322,
+      "archetype": "anchor",
+      "x": -5.414,
+      "y": -4.094,
       "n_games": 5
     },
     {
       "id": "b033c5d40d6d4dc58938ffce5c25a656",
       "name": "bibbaba",
-      "archetype": "striker",
-      "x": 1.002,
-      "y": 0.017,
+      "archetype": "flex",
+      "x": 0.986,
+      "y": -0.119,
       "n_games": 11
     },
     {
       "id": "cd781f576dae47d39601c9faaa32e74a",
       "name": "ravioli.",
       "archetype": "flex",
-      "x": -0.591,
-      "y": -1.86,
+      "x": -0.686,
+      "y": -1.861,
       "n_games": 5
     },
     {
       "id": "1c696a4c7ee04dbf826b83e4b443c489",
       "name": "N1TR.",
       "archetype": "unknown",
-      "x": -2.486,
-      "y": -0.612,
+      "x": -2.496,
+      "y": -0.74,
       "n_games": 1
     },
     {
       "id": "76561198082519855",
       "name": "Khrade",
       "archetype": "unknown",
-      "x": -1.349,
-      "y": -4.177,
+      "x": -1.547,
+      "y": -4.206,
       "n_games": 4
     },
     {
       "id": "76561198121103999",
       "name": "M7sn",
       "archetype": "unknown",
-      "x": -2.829,
-      "y": -2.352,
+      "x": -2.954,
+      "y": -2.209,
       "n_games": 4
     },
     {
       "id": "76561198189603111",
       "name": "C4",
       "archetype": "unknown",
-      "x": -13.851,
-      "y": 0.886,
+      "x": -13.781,
+      "y": 1.413,
       "n_games": 3
     },
     {
       "id": "76561198192459242",
       "name": "RLCS REFEREE",
       "archetype": "unknown",
-      "x": -25.705,
-      "y": -6.704,
+      "x": -26.0,
+      "y": -5.954,
       "n_games": 1
     },
     {
       "id": "76561198277776128",
       "name": "kexii",
       "archetype": "unknown",
-      "x": -1.159,
-      "y": -2.983,
+      "x": -1.257,
+      "y": -2.913,
       "n_games": 1
     },
     {
       "id": "76561198283907953",
       "name": "Tossis.",
       "archetype": "unknown",
-      "x": 2.034,
-      "y": -2.656,
+      "x": 1.918,
+      "y": -2.566,
       "n_games": 4
     },
     {
       "id": "76561198303997299",
       "name": "tweex",
       "archetype": "unknown",
-      "x": 3.62,
-      "y": -2.537,
+      "x": 3.466,
+      "y": -2.533,
       "n_games": 1
     },
     {
       "id": "76561198306438173",
       "name": "RLCS Referee",
       "archetype": "unknown",
-      "x": -35.915,
-      "y": -1.041,
+      "x": -35.89,
+      "y": 0.097,
       "n_games": 1
     },
     {
       "id": "76561198353053405",
       "name": "Mesho",
       "archetype": "unknown",
-      "x": -0.57,
-      "y": -2.105,
+      "x": -0.649,
+      "y": -2.057,
       "n_games": 4
     },
     {
       "id": "76561198807164849",
       "name": "Rayy14",
       "archetype": "unknown",
-      "x": -4.36,
-      "y": -1.969,
+      "x": -4.448,
+      "y": -2.051,
       "n_games": 4
     },
     {
       "id": "76561198812926287",
       "name": "kam",
       "archetype": "unknown",
-      "x": 0.254,
-      "y": 2.301,
+      "x": 0.378,
+      "y": 2.144,
       "n_games": 1
     },
     {
       "id": "76561198866065551",
       "name": "76561198",
       "archetype": "unknown",
-      "x": 3.167,
-      "y": -4.075,
+      "x": 2.984,
+      "y": -3.999,
       "n_games": 2
     },
     {
       "id": "76561199033743889",
       "name": "T7LM",
       "archetype": "unknown",
-      "x": 0.461,
-      "y": -1.607,
+      "x": 0.374,
+      "y": -1.327,
       "n_games": 4
     },
     {
       "id": "76561199041206257",
       "name": "wt",
       "archetype": "unknown",
-      "x": -1.953,
-      "y": -0.435,
+      "x": -1.968,
+      "y": -0.269,
       "n_games": 4
     },
     {
       "id": "76561199043382504",
       "name": "Mohanned",
       "archetype": "unknown",
-      "x": -2.234,
-      "y": 0.464,
+      "x": -2.225,
+      "y": 0.405,
       "n_games": 4
     },
     {
       "id": "76561199083377130",
       "name": "twnzr",
       "archetype": "unknown",
-      "x": -1.351,
-      "y": 3.823,
+      "x": -1.185,
+      "y": 3.49,
       "n_games": 1
     },
     {
       "id": "8443b8fa058b45c9b8b3af631e39f9a1",
       "name": "Krepezy",
       "archetype": "unknown",
-      "x": -2.27,
-      "y": -2.304,
+      "x": -2.386,
+      "y": -2.222,
       "n_games": 4
     },
     {
       "id": "c8de705537ba4831ad0e6656a2839d50",
       "name": "Teschow.",
       "archetype": "unknown",
-      "x": -1.453,
-      "y": -1.461,
+      "x": -1.507,
+      "y": -1.086,
       "n_games": 1
     },
     {
       "id": "e772949d6e854ecbad57d8fca178289a",
       "name": "RLCS Admin 2",
       "archetype": "unknown",
-      "x": -35.187,
-      "y": -1.881,
+      "x": -35.201,
+      "y": -0.756,
       "n_games": 1
     }
   ],
   "explained_variance": [
-    0.2313,
-    0.1306
+    0.2329,
+    0.1299
   ],
-  "silhouette": 0.1136
+  "silhouette": 0.0984
 }
