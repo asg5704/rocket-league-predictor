@@ -1,8 +1,8 @@
 {
   "n_trios": 69,
-  "synergy_mean": -0.04176758393447622,
-  "synergy_std": 0.22817579253576367,
-  "synergy_max": 0.6621749408983452,
-  "synergy_min": -0.6621749408983452,
+  "synergy_mean": -0.04310790330013714,
+  "synergy_std": 0.22964370515936053,
+  "synergy_max": 0.6601677148846959,
+  "synergy_min": -0.6601677148846959,
   "low_sample_trios": 3
 }

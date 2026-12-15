@@ -17,6 +17,7 @@ The caller is responsible for filtering out None matches before writing to parqu
 
 from typing import Optional
 
+from src.data_collection.player_aliases import canonical_player_id
 from src.data_collection.team_aliases import canonical_team
 from src.data_collection.schema import (
     MatchRaw,
@@ -63,6 +64,7 @@ def _parse_player_stats(
     raw_pid = player.get("id", {}).get("id", "")
     # Strip platform prefix (e.g. "steam:76561198...") → bare numeric ID
     player_id = raw_pid.split(":", 1)[-1] if ":" in raw_pid else raw_pid
+    player_id = canonical_player_id(player_id)
 
     stats = player.get("stats", {})
     core = stats.get("core", {})

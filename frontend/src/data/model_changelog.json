@@ -2,12 +2,12 @@
   {
     "date": "2026-12-13",
     "title": "RLCS 2027 Club Kick-off",
-    "matches": 521,
-    "players": 135,
+    "matches": 513,
+    "players": 134,
     "teams": 49,
     "silhouette": 0.0891,
-    "xgboostAccuracy": 0.55,
-    "xgboostRocAuc": 0.581,
+    "xgboostAccuracy": 0.545,
+    "xgboostRocAuc": 0.568,
     "top3": [
       "Gentle Mates",
       "Team Vitality",
