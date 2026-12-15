@@ -9,7 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/asg5704/rocket-league-predictor/actions/workflows/ci.yml/badge.svg)](https://github.com/asg5704/rocket-league-predictor/actions/workflows/ci.yml)
 [![pip-audit](https://github.com/asg5704/rocket-league-predictor/actions/workflows/pip-audit.yml/badge.svg)](https://github.com/asg5704/rocket-league-predictor/actions/workflows/pip-audit.yml)
-![Tests](https://img.shields.io/badge/tests-303-brightgreen)
+![Tests](https://img.shields.io/badge/tests-313-brightgreen)
 
 ![Python](https://img.shields.io/badge/Python-3.15-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
@@ -36,7 +36,7 @@ Given a pool of professional Rocket League players, the optimizer ranks every po
 - **Real pro data.** Replays from RLCS tournaments, pulled from the [Ballchasing](https://ballchasing.com) API. Ranked ladder matches are out of scope.
 - **Three ideas combined.** Each trio is scored on the players' own Elo, the mix of player archetypes, and a learned synergy score.
 - **Honest about its limits.** The win-probability model is only modestly better than a coin flip (see [Model performance](#model-performance)), and the README says so.
-- **Production-shaped.** FastAPI backend, React frontend, a single multi-stage Docker image, CI dependency auditing, and 283 tests.
+- **Production-shaped.** FastAPI backend, React frontend, a single multi-stage Docker image, CI dependency auditing, and 313 tests.
 
 <p align="center">
   <img src="docs/img/optimizer.jpg" alt="Lineup optimizer ranking trios from a six-player pool by synergy, archetype and Elo" width="880">
@@ -77,11 +77,15 @@ flowchart LR
 
 ## Model performance
 
-Cross-validated on RLCS World Championship 2026 data (328 matches, 121 players, 45 teams):
+Cross-validated the following data sets
+- RLCS World Championship 2026
+- RLCS 2027 Club Kick-off data
+
+Totals as of 12/14/2026: 513 matches, 134 players, 49 teams
 
 | Model   | Accuracy | ROC-AUC |
 | ------- | -------- | ------- |
-| XGBoost | 55.7%    | 0.60    |
+| XGBoost | 54.5%    | 0.568    |
 
 Pro matches are close by nature, and the dataset is small. The model carries a real but weak signal, so treat the output as a ranking aid and not a betting oracle. Synergy scores are also in-sample: the optimizer favors historically strong trios and does not make forward predictions. Every retrain is logged on the app's About page.
 
