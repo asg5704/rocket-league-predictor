@@ -82,6 +82,15 @@ spellings. After a download, list the distinct names
 New downloads are canonicalised automatically at parse time. Also add any new
 team to `data/processed/team_status.json` (country, and `"status": "defunct"` if it has ended).
 
+### 4-pre. Check player-ID aliases
+
+A player with two accounts (e.g. Epic and Steam) is split into two players. If
+a new name entry in `player_names.json` repeats an existing one,
+`tests/test_player_aliases.py` fails. Add the extra ID to `ALIASES` in
+`src/data_collection/player_aliases.py`, remove its name entry, then run
+`python -m src.data_collection.player_aliases` to rewrite the existing parquet.
+New downloads are mapped automatically at parse time.
+
 ### 4a. Elo ratings
 
 ```bash
@@ -259,6 +268,9 @@ but they will catch a broken pipeline. Also worth eyeballing:
 8. NRG Esports
 9. Pioneeers
 10. Chromax
+
+> Past 12/9/2026
+
 
 ## Dependency audit
 

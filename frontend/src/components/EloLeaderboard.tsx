@@ -66,7 +66,7 @@ function Row({ r }: { r: EloRating }) {
           </li>
         ))}
       </ul>
-      <span className="num text-right text-lg text-ink">
+      <span className="num text-left text-lg text-ink">
         {Math.round(r.elo)}
       </span>
       <div className="hidden pr-2 sm:block">
@@ -89,8 +89,7 @@ export function EloLeaderboard({ ratings }: Props) {
         </span>
         <span className="eyebrow">Team</span>
         <span className="eyebrow">Roster</span>
-        <span className="eyebrow text-right">Elo</span>
-        <span className="eyebrow hidden sm:block" aria-hidden="true" />
+        <span className="eyebrow text-left col-span-2">Combined Elo</span>
       </div>
 
       <ol className="divide-y divide-line">

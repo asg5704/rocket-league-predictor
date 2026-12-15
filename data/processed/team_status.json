@@ -3,6 +3,10 @@
     "country": null,
     "status": "active"
   },
+  "ALL GAMERS GLOBAL": {
+    "country": "cn",
+    "status": "active"
+  },
   "AMAPIANO": {
     "country": null,
     "status": "active"
@@ -17,7 +21,7 @@
   },
   "BIGODES": {
     "country": "br",
-    "status": "active"
+    "status": "defunct"
   },
   "BROCROCROS": {
     "country": null,
@@ -41,7 +45,7 @@
   },
   "DELACRUZ": {
     "country": "gb",
-    "status": "active"
+    "status": "defunct"
   },
   "DOS": {
     "country": "sa",
@@ -55,12 +59,24 @@
     "country": "br",
     "status": "active"
   },
+  "FUT ESPORTS": {
+    "country": "us",
+    "status": "active"
+  },
   "GEEKAY ESPORTS": {
     "country": "sa",
     "status": "active"
   },
   "GENTLE MATES": {
     "country": "fr",
+    "status": "active"
+  },
+  "Gen.G Mobil1 Racing": {
+    "country": "us",
+    "status": "active"
+  },
+  "HERETICS": {
+    "country": "es",
     "status": "active"
   },
   "KARMINE CORP": {
@@ -73,6 +89,10 @@
   },
   "MAGNIFICO": {
     "country": "br",
+    "status": "active"
+  },
+  "M80": {
+    "country": "us",
     "status": "active"
   },
   "MANCHESTER CITY": {
@@ -100,7 +120,7 @@
     "status": "active"
   },
   "PCS STRIDE": {
-    "country": "br",
+    "country": "fr",
     "status": "active"
   },
   "PIONEERS": {
@@ -145,7 +165,7 @@
   },
   "THE ULTIMATES": {
     "country": "sa",
-    "status": "active"
+    "status": "defunct"
   },
   "TWISTED MINDS": {
     "country": "sa",
@@ -172,5 +192,9 @@
   "YEAH BRUV": {
     "country": null,
     "status": "active"
+  },
+  "TEAM VISION": {
+    "country": null,
+    "status": "defunct"
   }
 }

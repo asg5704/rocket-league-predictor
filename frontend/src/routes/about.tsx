@@ -9,13 +9,11 @@ import {
   AlertTriangle,
   ScatterChart,
   History,
-  Palette,
   ExternalLink,
 } from "lucide-react";
 import { ArchetypeBadge } from "../components/ArchetypeBadge";
 import { ArchetypeClusterChart } from "../components/ArchetypeClusterChart";
 import changelog from "../data/model_changelog.json";
-import uiChangelog from "../data/ui_changelog.json";
 
 const REPO_URL = "https://github.com/asg5704/rocket-league-predictor";
 
@@ -362,27 +360,6 @@ function About() {
                   <div className="text-body">
                     Top 3: {e.top3.join(", ")}
                   </div>
-                </li>
-              ))}
-            </ul>
-          </Section>
-
-          <Section icon={<Palette size={20} />} title="UI tweaks">
-            <ul className="flex flex-col gap-3">
-              {uiChangelog.map((e) => (
-                <li
-                  key={e.date}
-                  className="border border-line rounded-md bg-deep px-3 py-2 text-sm leading-relaxed"
-                >
-                  <div className="flex items-baseline justify-between gap-2">
-                    <span className="text-ink font-semibold">{e.title}</span>
-                    <span className="text-muted">{e.date}</span>
-                  </div>
-                  <ul className="mt-1 list-disc pl-5 text-body">
-                    {e.changes.map((c) => (
-                      <li key={c}>{c}</li>
-                    ))}
-                  </ul>
                 </li>
               ))}
             </ul>
